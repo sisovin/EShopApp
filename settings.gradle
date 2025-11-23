@@ -1,0 +1,3 @@
+rootProject.name = 'EShopApp'
+
+include ':app'
